@@ -1,0 +1,4 @@
+@import "tailwindcss";
+.active-link {
+  @apply text-[#8B5E3C] font-bold;
+}
