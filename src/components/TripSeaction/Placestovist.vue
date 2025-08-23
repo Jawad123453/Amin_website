@@ -3,7 +3,7 @@
     <div class="flex items-center justify-between text-center mb-10 movingit">
       <h1 class="text-3xl text-white">All Places</h1>
       <router-link to="/mytrip">
-          <button class="bg-[#8B5E3C] py-3 px-5 text-xl text-black rounded-full cursor-pointer w-fit hover:-translate-y-2 transition duration-300">View Your Trip List</button>
+          <button class="bg-[#8B5E3C] py-3 px-5 text-xl text-white rounded-full cursor-pointer w-fit hover:-translate-y-2 transition duration-300">View Your Trip List</button>
       </router-link>
     </div>
     
@@ -76,19 +76,19 @@
 
         <div class="flex md:flex-row flex-col gap-3 items-center lg:justify-start justify-center">
           <a :href="info.googlemaplink" target="_blank" rel="noopener">
-            <button class="bg-[#8B5E3C] py-3 px-5 text-xl text-black rounded-full hover:-translate-y-2 transition duration-300">
-              <i class="fa-solid fa-location-dot"></i> Check Location
+            <button class="bg-[#8B5E3C] py-3 px-5 text-xl text-white rounded-full hover:-translate-y-2 transition duration-300">
+              <i class="fa-solid fa-location-dot text-white"></i> Check Location
             </button>
           </a>
 
           <router-link :to="'/trip/' + info.id">
-            <button class="bg-[#8B5E3C] py-3 px-5 text-xl text-black rounded-full hover:-translate-y-2 transition duration-300">
-              <i class="fa-solid fa-circle-info"></i> More Info
+            <button class="bg-[#8B5E3C] py-3 px-5 text-xl text-white rounded-full hover:-translate-y-2 transition duration-300">
+              <i class="fa-solid fa-circle-info text-white"></i> More Info
             </button>
           </router-link>
 
           <button
-            class="bg-[#8B5E3C] py-3 px-5 text-xl text-black rounded-full hover:-translate-y-2 transition duration-300"
+            class="bg-[#8B5E3C] py-3 px-5 text-xl text-white rounded-full hover:-translate-y-2 transition duration-300"
             @click="toggleItem(info)"
           >
             {{ isInMyList(info) ? 'Remove' : 'Add' }}
@@ -97,7 +97,7 @@
       </div>
 
       <div>
-        <img :src="'/src/assets/AboutSaydaIMG/' + info.image" class="w-150 rounded-4xl" />
+        <img :src="'/src/assets/' + info.image" class="w-150 rounded-4xl" />
       </div>
     </div>
 

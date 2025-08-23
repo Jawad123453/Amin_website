@@ -1,6 +1,6 @@
 <template>
   <div class="container mx-auto px-3 sm:px-10 mb-20 fadingin">
-    <h1 class="text-3xl font-bold mb-6">Your Travel Wishlist</h1>
+    <h1 class="text-3xl font-bold mb-6 text-white">Your Travel Wishlist</h1>
     <div id="map" style="height: 500px; width: 100%; border-radius: 12px;"></div>
     <button @click="centerMap" class="mt-6 bg-blue-600 text-white px-4 py-2 rounded shadow">
       Center Map

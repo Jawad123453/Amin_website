@@ -27,7 +27,7 @@
                 Today, Sidon Sea Castle is not only a prominent tourist attraction, but also a cultural and educational site—welcoming history lovers, school groups, and curious travelers. Surrounded by fishermen’s boats, seagulls, and the rhythmic sound of waves, the castle offers a rare blend of tranquility and historical intrigue. Just a short walk away lies the bustling Old Souk, Khan al-Franj, and Soap Museum, making it a central point for any cultural journey through Sidon.</p>
 
 
-                <button class="bg-[#8B5E3C] py-3 px-5 text-xl text-black rounded-full cursor-pointer w-fit hover:-translate-y-2 transition duration-300" @click="showVideo = true">3d Video Castle</button>
+                <button class="bg-[#8B5E3C] py-3 px-5 text-xl text-white rounded-full cursor-pointer w-fit hover:-translate-y-2 transition duration-300" @click="showVideo = true">3d Video Castle</button>
 
 
 

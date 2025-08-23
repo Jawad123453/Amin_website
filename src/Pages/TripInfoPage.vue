@@ -1,13 +1,13 @@
 <template>
     <div class="pt-35">
-        <div class="container mx-auto px-10 mb-20">
+        <div class="container mx-auto px-10 mb-20 text-white">
             <div v-if="trip">
-                <h1 class="text-3xl mb-10 newanimation1">{{trip.title}}</h1>
+                <h1 class="text-3xl mb-10 newanimation1 text-white">{{trip.title}}</h1>
                 <img :src="imageUrl" class="mb-10 w-full newanimation2">
                 <div class="flex items-start lg:items-center lg:gap-5 gap-2 flex-col lg:flex-row mb-10 newanimation3">
-                    <p><span class="text-[#8B5E3C] text-xl">Type Of Visit: </span> {{trip.typeOfVisit}}</p>
-                    <p><span class="text-[#8B5E3C] text-xl">kid Friendly: </span> {{trip.kidFriendly ? 'YES' : 'NO'}}</p>
-                    <p><span class="text-[#8B5E3C] text-xl">Category: </span> {{trip.category}}</p>
+                    <p class="text-white"><span class="text-[#8B5E3C] text-xl">Type Of Visit: </span> {{trip.typeOfVisit}}</p>
+                    <p class="text-white"><span class="text-[#8B5E3C] text-xl">kid Friendly: </span> {{trip.kidFriendly ? 'YES' : 'NO'}}</p>
+                    <p class="text-white"><span class="text-[#8B5E3C] text-xl">Category: </span> {{trip.category}}</p>
                     <p class="text-lg text-yellow-500">
                         <span v-for="i in 5" :key="i">
                             <i :class="i <= trip.popularity ? 'fa-solid fa-star' : 'fa-regular fa-star'"></i>
@@ -15,14 +15,14 @@
                         <span class="text-sm text-gray-500">({{ trip.popularity }} / 5)</span>
                     </p>
                 </div>
-                <p class="mb-10 newanimation4"><span class="text-[#8B5E3C] text-xl">Discription</span>: {{ trip.Discription }}</p>
-                <p class="mb-10 newanimation5"><span class="text-[#8B5E3C] text-xl">Why Visit: </span> {{trip.VisitResoan}}</p>
+                <p class="mb-10 newanimation4 text-white"><span class="text-[#8B5E3C] text-xl">Discription</span>: {{ trip.Discription }}</p>
+                <p class="mb-10 newanimation5 text-white"><span class="text-[#8B5E3C] text-xl">Why Visit: </span> {{trip.VisitResoan}}</p>
                 
                 
 
 
 
-                <div class="mb-10 newanimation6">
+                <div class="mb-10 newanimation6 text-white">
                     <span class="block text-[#8B5E3C] text-xl mb-2">Nearby Attractions:</span>
                     <ul class="flex flex-col lg:flex-row gap-3 flex-wrap">
                         <li
@@ -35,7 +35,7 @@
                     </ul>
                 </div>
                 
-                <button class="bg-[#8B5E3C] py-3 px-5 text-xl text-black rounded-full cursor-pointer w-fit hover:-translate-y-2 transition duration-300 newanimation7"><a :href="trip.googlemaplink" target="_blank"><i class="fa-solid fa-location-dot"></i> Location</a></button>
+                <button class="bg-[#8B5E3C] py-3 px-5 text-xl text-white rounded-full cursor-pointer w-fit hover:-translate-y-2 transition duration-300 newanimation7"><a :href="trip.googlemaplink" target="_blank"><i class="fa-solid fa-location-dot text-white"></i> Location</a></button>
             </div>
             <div v-else>
                 <h1>No Data</h1>
@@ -51,7 +51,7 @@
     const id = route.params.id
     const trip = state.AboutSaydadata.find(t => t.id === Number(id))
 
-    const imageUrl = new URL(`../assets/AboutSaydaIMG/${trip.image}`, import.meta.url).href
+    const imageUrl = new URL(`../assets/${trip.image}`, import.meta.url).href
 </script>
 
 <style scoped>

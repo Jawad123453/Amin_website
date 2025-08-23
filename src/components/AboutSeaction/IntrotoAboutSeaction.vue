@@ -39,7 +39,7 @@
 
         <div class="flex flex-col lg:flex-row gap-10 my-10 mt-20">
             <div class="w-full flex flex-col gap-5 fadingin">
-                <h1 class="text-3xl">Cadestral Map Saida</h1>
+                <h1 class="text-3xl text-white">Cadestral Map Saida</h1>
                 <img src="/src/assets/CadestralSaida.jpg" class="w-full rounded-3xl">
                 <p class="text-white">This city-scale cadastral map of Saida (Sidon) outlines land-use zones coded A, D1, D2, D3, F, Q1, B, T, C1, NP, and M—covering historical/residential/commercial areas, tourism investments, coastal frontage, low/high-density housing, cafeterias & restaurants, the fish market, and designated green/arcade areas.The legend highlights points of interest such as antiquities, beach, protective and heritage-conservation areas, mosques, stadium, markets, banks, port, parking lots, municipality, and hospitals.Parking availability is categorized as surface, underground, prepaid (surface/underground), and free. A light radial grid backdrop frames a fine-lined street network running along Saida’s coastline.</p>
         </div>
