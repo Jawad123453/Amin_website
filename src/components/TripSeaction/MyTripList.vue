@@ -49,7 +49,7 @@
         </div>
 
         <div>
-          <img :src="'/src/assets/AboutSaydaIMG/' + info.image" class="w-150 rounded-4xl" />
+          <img :src="info.image" class="w-150 rounded-4xl" />
         </div>
       </div>
     </div>
