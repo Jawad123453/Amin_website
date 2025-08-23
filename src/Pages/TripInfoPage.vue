@@ -76,9 +76,6 @@ const route = useRoute()
 const id = route.params.id
 const trip = state.AboutSaydadata.find(t => t.id === Number(id))
 
-// For images placed in /public:
-// - trip.image = "images/pic.jpg"  -> resolves to "/images/pic.jpg"
-// - or use an absolute URL (http/https) and it will be used as-is.
 const imageUrl = computed(() => {
   if (!trip || !trip.image) return ''
   const p = String(trip.image)
