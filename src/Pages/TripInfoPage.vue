@@ -28,7 +28,7 @@
                         <li
                         v-for="location in trip.Nearbylocations"
                         :key="location"
-                        class="p-2 border-2 border-[#8B5E3C] text-[#8B5E3C] rounded"
+                        class="p-2 border-2 border-[#8B5E3C] text-white rounded"
                         >
                         {{ location }}
                         </li>
@@ -51,7 +51,7 @@
     const id = route.params.id
     const trip = state.AboutSaydadata.find(t => t.id === Number(id))
 
-    const imageUrl = new URL(`../assets/${trip.image}`, import.meta.url).href
+    const imageUrl = new URL(`${trip.image}`, import.meta.url).href
 </script>
 
 <style scoped>

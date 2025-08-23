@@ -4,7 +4,7 @@
             <h1 class="text-4xl underline text-center appearnow">Build Your Mamory</h1>
             <div class="grid xl:grid-cols-4 md:grid-cols-2 sm:grid-cols-1 gap-10 justify-center text-center ">
                 <div v-for="numbi in imgs" :key="numbi">
-                    <div class="mainbody xl:w-70 xl:h-70 md:w-80 md:h-80 w-[320px] h-[320px] xl:rounded-full rounded-xl mx-auto goingright" :style="{ backgroundImage: `url('/src/assets/${numbi}.jpg')` }"></div>
+                    <div class="mainbody xl:w-70 xl:h-70 md:w-80 md:h-80 w-[320px] h-[320px] xl:rounded-full rounded-xl mx-auto goingright" :style="{ backgroundImage: `url('/${numbi}.jpg')` }"></div>
                 </div>
             </div>
             
