@@ -59,10 +59,10 @@
       v-for="info in filteredData"
       :key="info.id"
     >
-      <div class="place_text lg:w-250 md:w-fit lg:text-start text-center">
-        <h1 class="text-3xl text-[#8B5E3C] font-bold mb-10">{{ info.title }}</h1>
-        <p class="mb-10">{{ info.text }}</p>
-        <p class="text-sm italic mb-2">
+      <div class="place_text lg:w-250 md:w-fit lg:text-start text-center text-white">
+        <h1 class="text-3xl text-[#8B5E3C] font-bold mb-10 ">{{ info.title }}</h1>
+        <p class="mb-10 text-white">{{ info.text }}</p>
+        <p class="text-sm italic mb-2 text-white">
           Type: {{ info.typeOfVisit }} |
           Popularity: {{ info.popularity }}★ |
           Kid Friendly: {{ info.kidFriendly ? 'Yes' : 'No' }}
